@@ -1,0 +1,69 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+.yarn/*
+!.yarn/patches
+!.yarn/releases
+!.yarn/plugins
+!.yarn/versions
+
+# Environment / secrets (KEEP YOUR BOT TOKEN OUT OF GIT)
+.env
+.env.local
+.env.*.local
+*.env
+config.json
+secrets.json
+token.txt
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime / build artifacts
+dist/
+build/
+out/
+tmp/
+temp/
+*.tsbuildinfo
+
+# Generated ticket transcripts (can contain user data)
+transcripts/
+*.transcript.html
+
+# Caches
+.npm
+.eslintcache
+.cache/
+.parcel-cache/
+
+# Coverage / test output
+coverage/
+*.lcov
+.nyc_output/
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
